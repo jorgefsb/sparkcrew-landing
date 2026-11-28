@@ -43,7 +43,7 @@ Explore one concrete idea: bring a team of AI partners, with leadership roles, i
 
 It fits for learning about the idea and signing up.
 
-It is a proposal, not a contracted service or proof of a working product.
+It is a proposal, not a contracted service or proof of a working product. The landing is in Mexican Spanish.
 
 ## Where can I try it?
 

@@ -43,7 +43,7 @@ Explorar una idea concreta: llevar un equipo de partners de IA, con roles direct
 
 Conviene para conocer la idea y apuntarte.
 
-Es una propuesta, no un servicio contratado ni una prueba del producto funcionando. La landing está en inglés.
+Es una propuesta, no un servicio contratado ni una prueba del producto funcionando. La landing está en español de México.
 
 ## ¿Dónde lo pruebo?
 
